@@ -1,0 +1,44 @@
+name: Žádost vlastníka práv / Rights holder request
+description: Úprava nebo odstranění značky, vozu, budovy či jiného obsahu / Change or removal of a brand, car, building or other content
+title: "[Práva / Rights] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Žádost je veřejná. Nepište sem důvěrné ani osobní údaje.
+        This request is public. Please do not include confidential or personal information.
+  - type: input
+    id: company
+    attributes:
+      label: Firma nebo vlastník práv / Company or rights holder
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Váš vztah k vlastníkovi / Your relation to the owner
+      placeholder: zaměstnanec, právní zástupce / employee, legal representative
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: O jaký obsah jde / Which content
+      description: Název, znak, vůz, budova a místo ve hře / Name, mark, car, building and the place in the game
+    validations:
+      required: true
+  - type: dropdown
+    id: wish
+    attributes:
+      label: Co požadujete / What you ask for
+      options:
+        - Odstranit / Remove
+        - Upravit / Change
+        - Jiné / Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Podrobnosti / Details
+      description: Případně veřejný firemní kontakt pro odpověď / Optionally a public company contact for the answer
